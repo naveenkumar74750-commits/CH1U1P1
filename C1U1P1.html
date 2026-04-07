@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Quiz</title>
+  <style>
+    /* Body & container */
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      margin: 0;
+      padding: 40px 20px;
+      background: #f0f4f8;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+    }
+
+    .quiz-container {
+      background: #fff;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      max-width: 800px;
+      width: 100%;
+      transition: transform 0.3s ease;
+    }
+
+    .quiz-container:hover {
+      transform: translateY(-3px);
+    }
+
+    h2 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 20px;
+      font-size: 26px;
+    }
+
+    p.question {
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #34495e;
+    }
+
+    label {
+      display: block;
+      background: #f9f9f9;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 10px 15px;
+      margin-bottom: 10px;
+      cursor: pointer;
+      transition: background 0.3s, border-color 0.3s;
+    }
+
+    label:hover {
+      background: #e8f0fe;
+      border-color: #4a90e2;
+    }
+
+    input[type="radio"] {
+      margin-right: 10px;
+      accent-color: #4a90e2;
+    }
+
+    .correct {
+      background-color: #e6f7e6 !important;
+      border-color: #28a745 !important;
+      color: #155724;
+      font-weight: bold;
+    }
+
+    .wrong {
+      background-color: #fce8e6 !important;
+      border-color: #dc3545 !important;
+      color: #721c24;
+      font-weight: bold;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #4a90e2;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 15px;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #357ab8;
+    }
+
+    #result {
+      margin-top: 20px;
+      font-size: 20px;
+      text-align: center;
+      font-weight: 600;
+      color: #2c3e50;
+    }
+  </style>
+</head>
+<body>
+  <div class="quiz-container">
+    <h2>முதல் பருவம் - Part 1</h2>
+    <form id="quiz">
+	
+	<div class="question-block">
+      <p class="question">1. தமிழுக்கும் அமுதென்றுபேர் – அந்தத் தமிழ் இன்பத் தமிழ் எங்கள் உயிருக்கு நேர்! – என்ற பாடல் வரியின் ஆசிரியர் யார்?</p>
+      <label><input type="radio" name="q1" value="பாரதியார்">பாரதியார்</label>
+      <label><input type="radio" name="q1" value="வாணிதாசன்">வாணிதாசன்</label>
+	  <label><input type="radio" name="q1" value="தாராபாரதி">தாராபாரதி</label>
+      <label><input type="radio" name="q1" value="பாரதிதாசன்">பாரதிதாசன்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">2. தமிழுக்கு நிலவென்று பேர் – இன்பத் தமிழ் எங்கள் சமூகத்தின் விளைவுக்கு நீர்! – என்ற பாடல் வரி ‘_________’ என்ற நூலில் ‘தமிழ்’ என்னும் தலைப்பின்கீழ் இடம்பெற்றுள்ளது.</p>
+      <label><input type="radio" name="q2" value="பாரதியார் கவிதைகள்">பாரதியார் கவிதைகள்</label>
+      <label><input type="radio" name="q2" value="பாரதிதாசன் கவிதைகள்">பாரதிதாசன் கவிதைகள்</label>
+	  <label><input type="radio" name="q2" value="வாணிதாசன் கவிதைகள்">வாணிதாசன் கவிதைகள்</label>
+      <label><input type="radio" name="q2" value="பெருஞ்சித்திரனார் கவிதைகள்">பெருஞ்சித்திரனார் கவிதைகள்</label><br>
+	</div>
+	
+	<div class="question-block">
+      <p class="question">3. தமிழுக்கு மணமென்று பேர் – இன்பத் தமிழ் எங்கள் வாழ்வுக்கு நிருமித்த ஊர்! – என்ற பாடல் பாடல்வரியோடு தொடர்பான வார்த்தையைத் தேர்ந்தெடு?</p>
+      <label><input type="radio" name="q3" value="கன்னித்தமிழ்">கன்னித்தமிழ்</label>
+      <label><input type="radio" name="q3" value="அழகிய தமிழ்">அழகிய தமிழ்</label>
+	  <label><input type="radio" name="q3" value="இன்பத்தமிழ்">இன்பத்தமிழ்</label>
+      <label><input type="radio" name="q3" value="தொன்மைத்தமிழ்">தொன்மைத்தமிழ்</label><br>
+	</div>
+	
+	<div class="question-block">
+      <p class="question">4. தமிழ் எங்கள் இளமைக்குப் பால் – இன்பத் தமிழ் நல்ல புகழ்மிக்க புலவர்க்கு வேல்! என்ற பாடல் வரியின் ஆசிரியர் யார்?</p>
+      <label><input type="radio" name="q4" value="பாரதியார்">பாரதியார்</label>
+      <label><input type="radio" name="q4" value="வாணிதாசன்">வாணிதாசன்</label>
+	  <label><input type="radio" name="q4" value="தாராபாரதி">தாராபாரதி</label>
+      <label><input type="radio" name="q4" value="பாரதிதாசன்">பாரதிதாசன்</label><br>
+	</div>
+	
+    <div class="question-block">
+      <p class="question">5. தமிழ் எங்கள் உயர்வுக்கு வான் – இன்பத் தமிழ் எங்கள் அசதிக்குச் சுடர்தந்த தேன்! – என்ற பாடல் வரி ‘____________’ என்ற நூலில் ‘தமிழ்’ என்னும் தலைப்பின்கீழ் இடம்பெற்றுள்ளது.</p>
+      <label><input type="radio" name="q5" value="பாரதியார் கவிதைகள்">பாரதியார் கவிதைகள்</label>
+      <label><input type="radio" name="q5" value="பாரதிதாசன் கவிதைகள்">பாரதிதாசன் கவிதைகள்</label>
+	  <label><input type="radio" name="q5" value="வாணிதாசன் கவிதைகள்">வாணிதாசன் கவிதைகள்</label>
+      <label><input type="radio" name="q5" value="பெருஞ்சித்திரனார் கவிதைகள்">பெருஞ்சித்திரனார் கவிதைகள்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">6. தமிழ் எங்கள் அறிவுக்குத் தோள் – இன்பத் தமிழ் எங்கள் கவிதைக்கு வயிரத்தின் வாள்! – என்ற பாடல் பாடல்வரியோடு தொடர்பான வார்த்தையைத் தேர்ந்தெடு?</p>
+      <label><input type="radio" name="q6" value="கன்னித்தமிழ்">கன்னித்தமிழ்</label>
+      <label><input type="radio" name="q6" value="அழகிய தமிழ்">அழகிய தமிழ்</label>
+	  <label><input type="radio" name="q6" value="இன்பத்தமிழ்">இன்பத்தமிழ்</label>
+      <label><input type="radio" name="q6" value="தொன்மைத்தமிழ்">தொன்மைத்தமிழ்</label><br>
+	</div>
+	
+    <div class="question-block">
+      <p class="question">7. கண்ணே! மணியே! என்று குழந்தையைக் கொஞ்சுவதும் உண்டு. அது போல _________________ என்பவர் நம் செந்தமிழுக்குப் பெயர்கள் பல சூட்டி மகிழ்ந்துள்ளார்.</p>
+      <label><input type="radio" name="q7" value="இளங்கோவடிகள்">இளங்கோவடிகள்</label>
+      <label><input type="radio" name="q7" value="உமறுப்புலவர்">உமறுப்புலவர்</label>
+	  <label><input type="radio" name="q7" value="கவிமணி தேசிக விநாயகம் பிள்ளை">கவிமணி தேசிக விநாயகம் பிள்ளை</label>
+      <label><input type="radio" name="q7" value="பாரதிதாசன்">பாரதிதாசன்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">8. கீழ்க்கண்டவற்றுள் சரியானது எது?</p></br>
+	  <p>I. நிருமித்த – உருவாக்கிய</p>
+	  <p>II. விளைவு – வளர்ச்சி</p>
+	  <p>III. சமூகம் – மக்கள் குழு</p>
+	  <p>IV. அசதி – சோர்வு</p>
+      <label><input type="radio" name="q8" value="I, II மட்டும் சரி">I, II மட்டும் சரி</label>
+      <label><input type="radio" name="q8" value="II, III மட்டும் சரி">II, III மட்டும் சரி</label>
+	  <label><input type="radio" name="q8" value="III, IV மட்டும் சரி">III, IV மட்டும் சரி</label>
+      <label><input type="radio" name="q8" value="I, II, III, IV அனைத்தும் சரி">I, II, III, IV அனைத்தும் சரி</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">9. தமிழ் எங்கள் இளமைக்குக் காரணமான ______________ போன்றது. நல்ல புகழ்மிகுந்த புலவர்களுக்குக் கூர்மையான வேல் போன்ற கருவியாகும்.</p>
+      <label><input type="radio" name="q9" value="நீர்">நீர்</label>
+      <label><input type="radio" name="q9" value="உணவு">உணவு</label>
+	  <label><input type="radio" name="q9" value="பால்">பால்</label>
+      <label><input type="radio" name="q9" value="அமிர்தம்">அமிர்தம்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">10. தமிழ் எங்கள் உயர்விற்கு எல்லையாகிய வானம் போன்றது. இன்பத்தமிழ் எங்கள் சோர்வை நீக்கி ஒளிரச் செய்யும் ____________ போன்றது.</p>
+      <label><input type="radio" name="q10" value="நீர்">நீர்</label>
+      <label><input type="radio" name="q10" value="தேன்">தேன்</label>
+	  <label><input type="radio" name="q10" value="பால்">பால்</label>
+      <label><input type="radio" name="q10" value="அமிர்தம்">அமிர்தம்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">11. தமிழ் எங்கள் அறிவுக்குத் துணை கொடுக்கும் தோள் போன்றது. தமிழ் எங்கள் கவிதைக்கு வைரம் போன்ற உறுதி மிக்க ____________ ஆகும்.</p>
+      <label><input type="radio" name="q11" value="சக்தி">சக்தி</label>
+      <label><input type="radio" name="q11" value="அணிகலன்">அணிகலன்</label>
+	  <label><input type="radio" name="q11" value="வாள்">வாள்</label>
+      <label><input type="radio" name="q11" value="கனக சுப்புரத்தினம்">இவற்றில் ஏதுமில்லை</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">12. பாரதிதாசனின் இயற்பெயர் ___________________ ஆகும்.</p>
+      <label><input type="radio" name="q12" value="செந்தமிழ்தாசன்">செந்தமிழ்தாசன்</label>
+      <label><input type="radio" name="q12" value="வணங்கா முடி">வணங்கா முடி</label>
+	  <label><input type="radio" name="q12" value="ராமலிங்கம்">ராமலிங்கம்</label>
+      <label><input type="radio" name="q12" value="கனக சுப்புரத்தினம்">கனக சுப்புரத்தினம்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">13. பாரதிதாசன் அவர்கள் _________________ என்பவரின் கவிதைகள் மீது கொண்ட பற்றின் காரணமாகத் தம் பெயரைப் பாரதிதாசன் என மாற்றிக் கொண்டார்.</p>
+      <label><input type="radio" name="q13" value="பெருஞ்சித்திரனார்">பெருஞ்சித்திரனார்</label>
+      <label><input type="radio" name="q13" value="நாமக்கல் கவிஞர்">நாமக்கல் கவிஞர்</label>
+	  <label><input type="radio" name="q13" value="பாரதியார்">பாரதியார்</label>
+      <label><input type="radio" name="q13" value="மீனாட்சி சுந்தரனார்">மீனாட்சி சுந்தரனார்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">14. தம் கவிதைகளில் பெண்கல்வி, கைம்பெண் மறுமணம், பொதுவுடைமை, பகுத்தறிவு முதலான புரட்சிகரமான கருத்துகளைப் பாடுபொருளாகப் பாடியுள்ளவர் யார்?</p>
+      <label><input type="radio" name="q14" value="பாரதியார்">பாரதியார்</label>
+      <label><input type="radio" name="q14" value="வாணிதாசன்">வாணிதாசன்</label>
+	  <label><input type="radio" name="q14" value="தாராபாரதி">தாராபாரதி</label>
+      <label><input type="radio" name="q14" value="பாரதிதாசன்">பாரதிதாசன்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">15. புரட்சிக்கவி, பாவேந்தர் என்று போற்றப்படுகிறவர் யார்?</p>
+      <label><input type="radio" name="q15" value="பாரதியார்">பாரதியார்</label>
+      <label><input type="radio" name="q15" value="பாரதிதாசன்">பாரதிதாசன்</label>
+	  <label><input type="radio" name="q15" value="தாராபாரதி">தாராபாரதி</label>
+      <label><input type="radio" name="q15" value="வாணிதாசன்">வாணிதாசன்</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">16. தமிழுக்கு நிலவு என்று பெயர். இன்பத்தமிழ் எங்கள் சமூக வளர்ச்சிக்கு அடிப்படையான _____________ போன்றது.</p>
+      <label><input type="radio" name="q16" value="நீர்">நீர்</label>
+      <label><input type="radio" name="q16" value="நெருப்பு">நெருப்பு</label>
+	  <label><input type="radio" name="q16" value="உணவு">உணவு</label>
+      <label><input type="radio" name="q16" value="காற்று">காற்று</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">17. தமிழே உயிரே வணக்கம் தாய்பிள்ளை உறவம்மா உனக்கும் எனக்கும் அமிழ்தே நீ இல்லை என்றால் – என்ற பாடல் வரியின் ஆசிரியர் யார்?</p>
+      <label><input type="radio" name="q17" value="பட்டுக்கோட்டை கல்யாணசுந்தரம்">பட்டுக்கோட்டை கல்யாணசுந்தரம்</label>
+      <label><input type="radio" name="q17" value="நெல்லை சு.முத்து">நெல்லை சு.முத்து</label>
+	  <label><input type="radio" name="q17" value="காசி ஆனந்தன்">காசி ஆனந்தன்</label>
+      <label><input type="radio" name="q17" value="அறிவுமதி">அறிவுமதி</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">18. அத்தனையும் வாழ்வில் கசக்கும் புளிக்கும் தமிழே உன்னை நினைக்கும் தமிழன் என் நெஞ்சம் இனிக்கும் இனிக்கும் – என்ற பாடல் வரியின் ஆசிரியர் யார்?</p>
+      <label><input type="radio" name="q18" value="பட்டுக்கோட்டை கல்யாணசுந்தரம்">பட்டுக்கோட்டை கல்யாணசுந்தரம்</label>
+      <label><input type="radio" name="q18" value="நெல்லை சு.முத்து">நெல்லை சு.முத்து</label>
+	  <label><input type="radio" name="q18" value="காசி ஆனந்தன்">காசி ஆனந்தன்</label>
+      <label><input type="radio" name="q18" value="அறிவுமதி">அறிவுமதி</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">19. நிலவு + என்று என்பதனைச் சேர்த்து எழுதக் கிடைக்கும் சொல் _________</p>
+      <label><input type="radio" name="q19" value="நிலயென்று">நிலயென்று</label>
+      <label><input type="radio" name="q19" value="நிலவென்று">நிலவென்று</label>
+	  <label><input type="radio" name="q19" value="நிலவன்று">நிலவன்று</label>
+      <label><input type="radio" name="q19" value="நிலவுஎன்ற">நிலவுஎன்ற</label><br>
+	</div>
+
+    <div class="question-block">
+      <p class="question">20. தமிழ் + எங்கள் என்பதனைச் சேர்த்து எழுதக் கிடைக்கும் சொல் _________</p>
+      <label><input type="radio" name="q20" value="தமிழங்கள்">தமிழங்கள்</label>
+      <label><input type="radio" name="q20" value="தமிழெங்கள்">தமிழெங்கள்</label>
+	  <label><input type="radio" name="q20" value="தமிழுங்கள்">தமிழுங்கள்</label>
+      <label><input type="radio" name="q20" value="தமிழ்எங்கள்">தமிழ்எங்கள்</label><br>
+	</div>
+
+    
+  <button type="button" onclick="checkAnswers()">சரிபார்க்கவும்</button>
+  
+  </form>
+
+
+<h3 id="result"></h3>
+
+</div>
+
+  <script>
+function checkAnswers() {
+  let score = 0;
+
+  const answers = {
+    q1: "பாரதிதாசன்",
+    q2: "பாரதிதாசன் கவிதைகள்",
+    q3: "இன்பத்தமிழ்",
+    q4: "பாரதிதாசன்",
+    q5: "பாரதிதாசன் கவிதைகள்",
+    q6: "இன்பத்தமிழ்",
+    q7: "பாரதிதாசன்",
+    q8: "I, II, III, IV அனைத்தும் சரி",
+    q9: "பால்",
+    q10: "தேன்",
+    q11: "வாள்",
+    q12: "கனக சுப்புரத்தினம்",
+    q13: "பாரதியார்",
+    q14: "பாரதிதாசன்",
+    q15: "பாரதிதாசன்",
+    q16: "நீர்",
+    q17: "காசி ஆனந்தன்",
+    q18: "காசி ஆனந்தன்",
+    q19: "நிலவென்று",
+    q20: "தமிழெங்கள்"
+  };
+
+  let unanswered = [];
+
+  // ✅ Step 1: Check unanswered மட்டும்
+  for (let q in answers) {
+    let selected = document.querySelector(`input[name="${q}"]:checked`);
+    if (!selected) {
+      unanswered.push(q);
+    }
+  }
+
+  // 🚨 If any unanswered → STOP here
+  if (unanswered.length > 0) {
+    document.getElementById("result").style.color = "red";
+    document.getElementById("result").innerText =
+      "தயவுசெய்து அனைத்து கேள்விகளுக்கும் பதிலளிக்கவும்! விடுபட்டவை: " +
+      unanswered.join(", ");
+    return;
+  }
+
+  // ✅ Step 2: Now do highlighting + score
+  for (let q in answers) {
+    let options = document.querySelectorAll(`input[name="${q}"]`);
+
+    options.forEach(option => {
+      let label = option.parentElement;
+      label.classList.remove("correct", "wrong");
+
+      if (option.value === answers[q]) {
+        label.classList.add("correct");
+      }
+
+      if (option.checked) {
+        if (option.value === answers[q]) {
+          score++;
+        } else {
+          label.classList.add("wrong");
+        }
+      }
+    });
+  }
+
+  // ✅ Final score
+  document.getElementById("result").style.color = "green";
+  document.getElementById("result").innerText =
+    "உங்கள் மதிப்பெண்: " + score + "/" + Object.keys(answers).length;
+}
+
+</script>
+</body>
+</html>
